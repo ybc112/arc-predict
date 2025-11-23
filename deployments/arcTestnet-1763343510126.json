@@ -1,0 +1,16 @@
+{
+  "network": "arcTestnet",
+  "chainId": "5042002",
+  "deployer": "0x99f8C4e03181022125CAB1A9929Ab44027AD276a",
+  "timestamp": "2025-11-17T01:38:30.125Z",
+  "contracts": {
+    "PredictionMarket": {
+      "address": "0xE46b0bFdE7A5D5941cBE95e03E8a6e9910afedBf",
+      "constructorArgs": []
+    },
+    "CrossChainBridge": {
+      "address": "0x46d868c46865898FA2553D4e9702E85F062EB9C7",
+      "constructorArgs": []
+    }
+  }
+}
